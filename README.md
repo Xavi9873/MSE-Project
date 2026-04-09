@@ -1,2 +1,3 @@
 # MSE-Project
-# mario es gay 
+# mario morales
+# pedro troncoso
