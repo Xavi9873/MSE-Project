@@ -1,4 +1,4 @@
 # MSE-Project
-# mario morales
+# Mario Morales
 # pedro troncoso
 # Xavier Clemente
